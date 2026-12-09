@@ -1,0 +1,608 @@
+
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard SIAKAD Mini</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous">
+
+    <style>
+        body {
+            background-color: #f5f7fa;
+        }
+
+        .sidebar {
+            min-height: calc(100vh - 56px);
+        }
+
+        .sidebar .nav-link {
+            color: #333;
+            border-radius: 8px;
+            margin-bottom: 5px;
+        }
+
+        .sidebar .nav-link.active {
+            background-color: #f33d98;
+            color: white;
+        }
+
+        .card {
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-primary sticky-top"
+        data-bs-theme="dark">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand fw-bold" href="#">
+                SIAKAD Mini
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navAdmin"
+                aria-controls="navAdmin"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navAdmin">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+                    <li class="nav-item">
+                        <button type="button"
+                            class="btn btn-outline-light btn-sm position-relative my-2 my-lg-0">
+
+                            Notifikasi
+
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                3
+                                <span class="visually-hidden">
+                                    notifikasi belum dibaca
+                                </span>
+                            </span>
+
+                        </button>
+                    </li>
+
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle" href="#"
+                            role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+
+                            Admin Prodi
+
+                        </a>
+
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#">Profil</a></li>
+                            <li><a class="dropdown-item" href="#">Pengaturan</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Logout</a></li>
+                        </ul>
+
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- LAYOUT DASHBOARD -->
+    <div class="container-fluid">
+        <div class="row">
+
+            <!-- SIDEBAR -->
+            <aside class="col-lg-2 p-0">
+
+                <div class="offcanvas-lg offcanvas-start bg-white sidebar p-3"
+                    tabindex="-1" id="sidebarMenu"
+                    aria-labelledby="judulSidebar">
+
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="judulSidebar">
+                            Menu Dashboard
+                        </h5>
+
+                        <button type="button" class="btn-close"
+                            data-bs-dismiss="offcanvas"
+                            data-bs-target="#sidebarMenu"
+                            aria-label="Tutup">
+                        </button>
+                    </div>
+
+                    <div class="offcanvas-body d-block">
+
+                        <h6 class="text-secondary mb-3">
+                            MENU UTAMA
+                        </h6>
+
+                        <ul class="nav flex-column">
+
+                            <li class="nav-item">
+                                <a href="#dashboard"
+                                    class="nav-link active">
+                                    Dashboard
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="#mahasiswa" class="nav-link">
+                                    Data Mahasiswa
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="#terbaru" class="nav-link">
+                                    Mahasiswa Terbaru
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </div>
+            </aside>
+
+
+            <!-- KONTEN UTAMA -->
+            <main class="col-lg-10 p-4" id="dashboard">
+
+                <!-- HEADER -->
+                <div class="d-flex justify-content-between align-items-center mb-4">
+
+                    <div>
+                        <h3 class="fw-bold">Dashboard</h3>
+                        <p class="text-secondary">
+                            Selamat datang di Sistem Informasi Akademik.
+                        </p>
+                    </div>
+
+                    <button class="btn btn-primary d-lg-none"
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#sidebarMenu">
+                        Menu
+                    </button>
+
+                </div>
+
+
+                <!-- CARD STATISTIK -->
+                <div class="row row-cols-1 row-cols-md-3 g-3 mb-4">
+
+                    <div class="col">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <h6 class="text-secondary">
+                                    Total Mahasiswa
+                                </h6>
+                                <h3 class="fw-bold">5</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <h6 class="text-secondary">
+                                    Mahasiswa Aktif
+                                </h6>
+                                <h3 class="fw-bold text-success">3</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <h6 class="text-secondary">
+                                    Mahasiswa Cuti
+                                </h6>
+                                <h3 class="fw-bold text-warning">1</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- CARD MAHASISWA TERBARU -->
+                <div class="card shadow-sm mb-4" id="terbaru">
+
+                    <div class="card-header bg-white">
+                        <h5 class="mb-0">
+                            Mahasiswa Terbaru
+                        </h5>
+                    </div>
+
+                    <ul class="list-group list-group-flush">
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Andi Saputra
+                            <span class="badge text-bg-primary">
+                                Angkatan 2026
+                            </span>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Siti Aulia
+                            <span class="badge text-bg-primary">
+                                Angkatan 2026
+                            </span>
+                        </li>
+
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Rizky Pratama
+                            <span class="badge text-bg-primary">
+                                Angkatan 2025
+                            </span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- TABEL MAHASISWA -->
+                <div class="card shadow-sm" id="mahasiswa">
+
+                    <div class="card-header bg-white">
+                        <h5 class="mb-0">
+                            Data Mahasiswa
+                        </h5>
+                    </div>
+
+                    <div class="card-body">
+
+                        <!-- PENCARIAN -->
+                        <div class="row g-3 mb-3">
+
+                            <div class="col-md-6">
+                                <label for="cari" class="form-label">
+                                    Cari NIM atau Nama
+                                </label>
+
+                                <input type="search"
+                                    id="cari"
+                                    class="form-control"
+                                    placeholder="Masukkan NIM atau Nama...">
+                            </div>
+
+                            <!-- FILTER STATUS -->
+                            <div class="col-md-6">
+                                <label for="filterStatus" class="form-label">
+                                    Filter Status
+                                </label>
+
+                                <select id="filterStatus"
+                                    class="form-select">
+
+                                    <option value="semua">
+                                        Semua Status
+                                    </option>
+
+                                    <option value="aktif">
+                                        Aktif
+                                    </option>
+
+                                    <option value="cuti">
+                                        Cuti
+                                    </option>
+
+                                    <option value="non-aktif">
+                                        Non-aktif
+                                    </option>
+
+                                </select>
+                            </div>
+
+                        </div>
+
+
+                        <!-- TABEL -->
+                        <div class="table-responsive">
+
+                            <table class="table table-hover align-middle">
+
+                                <caption>
+                                    Daftar data mahasiswa SIAKAD Mini.
+                                </caption>
+
+                                <thead class="table-light">
+
+                                    <tr>
+                                        <th scope="col">NIM</th>
+                                        <th scope="col">Nama</th>
+                                        <th scope="col">Status</th>
+                                        <th scope="col">Aksi</th>
+                                    </tr>
+
+                                </thead>
+
+                                <tbody id="tabelMhs">
+
+                                    <tr>
+                                        <td>2310010001</td>
+                                        <td>Andi Saputra</td>
+                                        <td>
+                                            <span class="badge text-bg-success">
+                                                Aktif
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <button type="button"
+                                                class="btn btn-outline-primary btn-sm"
+                                                data-bs-toggle="modal"
+                                                data-bs-target="#modalDetail"
+                                                data-nim="2310010001"
+                                                data-nama="Andi Saputra">
+                                                Detail
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>2310010002</td>
+                                        <td>Siti Aulia</td>
+                                        <td>
+                                            <span class="badge text-bg-success">
+                                                Aktif
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <button type="button"
+                                                class="btn btn-outline-primary btn-sm"
+                                                data-bs-toggle="modal"
+                                                data-bs-target="#modalDetail"
+                                                data-nim="2310010002"
+                                                data-nama="Siti Aulia">
+                                                Detail
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>2310010003</td>
+                                        <td>Rizky Pratama</td>
+                                        <td>
+                                            <span class="badge text-bg-warning">
+                                                Cuti
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <button type="button"
+                                                class="btn btn-outline-primary btn-sm"
+                                                data-bs-toggle="modal"
+                                                data-bs-target="#modalDetail"
+                                                data-nim="2310010003"
+                                                data-nama="Rizky Pratama">
+                                                Detail
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>2310010004</td>
+                                        <td>Dewi Anggraini</td>
+                                        <td>
+                                            <span class="badge text-bg-danger">
+                                                Non-aktif
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <button type="button"
+                                                class="btn btn-outline-primary btn-sm"
+                                                data-bs-toggle="modal"
+                                                data-bs-target="#modalDetail"
+                                                data-nim="2310010004"
+                                                data-nama="Dewi Anggraini">
+                                                Detail
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>2310010005</td>
+                                        <td>Budi Santoso</td>
+                                        <td>
+                                            <span class="badge text-bg-success">
+                                                Aktif
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <button type="button"
+                                                class="btn btn-outline-primary btn-sm"
+                                                data-bs-toggle="modal"
+                                                data-bs-target="#modalDetail"
+                                                data-nim="2310010005"
+                                                data-nama="Budi Santoso">
+                                                Detail
+                                            </button>
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                        <p id="infoCari"
+                            class="small text-secondary mb-0"
+                            aria-live="polite">
+                        </p>
+
+                    </div>
+                </div>
+
+            </main>
+
+        </div>
+    </div>
+
+
+    <!-- MODAL DETAIL -->
+    <div class="modal fade" id="modalDetail"
+        tabindex="-1"
+        aria-labelledby="judulDetail"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-lg">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="judulDetail">
+                        Detail Mahasiswa
+                    </h5>
+
+                    <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Tutup">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <p>
+                        <strong>NIM:</strong>
+                        <span id="detailNim"></span>
+                    </p>
+
+                    <p>
+                        <strong>Nama:</strong>
+                        <span id="detailNama"></span>
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                        Tutup
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- JAVASCRIPT BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous">
+    </script>
+
+
+    <!-- JAVASCRIPT DETAIL, PENCARIAN DAN FILTER -->
+    <script>
+
+        // MODAL DETAIL MAHASISWA
+        const modalDetail = document.getElementById('modalDetail');
+
+        modalDetail.addEventListener('show.bs.modal', function (event) {
+
+            const tombol = event.relatedTarget;
+
+            document.getElementById('detailNim').textContent =
+                tombol.dataset.nim;
+
+            document.getElementById('detailNama').textContent =
+                tombol.dataset.nama;
+
+        });
+
+
+        // PENCARIAN DAN FILTER STATUS
+        const cari = document.getElementById('cari');
+
+        const filterStatus = document.getElementById('filterStatus');
+
+        const infoCari = document.getElementById('infoCari');
+
+        const tbody = document.getElementById('tabelMhs');
+
+
+        function saringMahasiswa() {
+
+            const kata = cari.value.trim().toLowerCase();
+
+            const statusDipilih = filterStatus.value;
+
+            const baris = tbody.querySelectorAll('tr');
+
+            let jumlah = 0;
+
+
+            baris.forEach(function (tr) {
+
+                const nim = tr.cells[0].textContent.toLowerCase();
+
+                const nama = tr.cells[1].textContent.toLowerCase();
+
+                const status = tr.cells[2].textContent.trim().toLowerCase();
+
+
+                const cocokCari =
+                    nim.includes(kata) || nama.includes(kata);
+
+                const cocokStatus =
+                    statusDipilih === 'semua' ||
+                    status === statusDipilih;
+
+
+                const tampil = cocokCari && cocokStatus;
+
+                tr.classList.toggle('d-none', !tampil);
+
+
+                if (tampil) {
+                    jumlah++;
+                }
+
+            });
+
+
+            infoCari.textContent =
+                jumlah + ' dari ' + baris.length +
+                ' mahasiswa ditampilkan';
+
+        }
+
+
+        cari.addEventListener('input', saringMahasiswa);
+
+        filterStatus.addEventListener('change', saringMahasiswa);
+
+        saringMahasiswa();
+
+    </script>
+
+</body>
+</html>
